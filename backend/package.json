@@ -3,11 +3,10 @@
   "version": "1.0.0",
   "description": "Backend API for Scooter Fleet Management Platform",
   "main": "src/index.js",
-  "type": "module",
   "scripts": {
     "start": "node src/index.js",
     "dev": "nodemon src/index.js",
-    "migrate": "node migrations/run.js",
+    "migrate": "node migrations-run.js",
     "test": "jest",
     "lint": "eslint src/**/*.js",
     "docker:build": "docker build -t scooter-fleet-backend .",

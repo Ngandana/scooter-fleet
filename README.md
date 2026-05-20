@@ -116,7 +116,7 @@ A complete platform for South African scooter owners to manage delivery fleets w
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/scooter-fleet.git
+git clone https://github.com/Ngandana/scooter-fleet.git
 cd scooter-fleet
 
 # Create .env file
